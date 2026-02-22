@@ -1,0 +1,9 @@
+services:
+  db-hikari:
+    image: postgres:latest
+    environment:
+      - POSTGRES_DB=library
+      - POSTGRES_USER=library
+      - POSTGRES_PASSWORD=library
+    ports:
+      - 9432:5432

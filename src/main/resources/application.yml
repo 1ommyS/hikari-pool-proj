@@ -1,0 +1,10 @@
+url: jdbc:postgresql://localhost:9432/library
+user: library
+password: library
+hikar:
+  poolName: library-db-pg-pool
+  maximumPoolSize: 10
+  minimumIdle: 2
+  connectionTimeout: 3000
+  idleTimeout: 60000
+  leakDetectionThreshold: 50
